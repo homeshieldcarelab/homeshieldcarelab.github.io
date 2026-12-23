@@ -1391,12 +1391,12 @@ a.blog-card:hover { border-color: var(--warm); }
       '<article class="short-card clip-card" id="short-' + esc(s.id) + '">' +
         '<a class="clip-frame" href="' + esc(s.clipUrl) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(s.title) + ' — 네이버 클립에서 보기">' +
           '<img src="' + esc(s.poster || '') + '" alt="' + esc(s.title) + '" loading="lazy">' +
-          (s.badge ? '<span class="video-badge">' + esc(s.badge) + '</span>' : '') +
           '<span class="clip-play" aria-hidden="true">▶</span>' +
           (s.durationLabel ? '<span class="clip-dur">' + esc(s.durationLabel) + '</span>' : '') +
         '</a>' +
         '<div class="short-body">' +
           '<div class="case-meta">' +
+            (s.badge ? '<span class="tag">' + esc(s.badge) + '</span>' : '') +
             (s.durationLabel ? '<span class="tag tag-warm">' + esc(s.durationLabel) + '</span>' : '') +
             (s.date ? '<span class="tag">' + esc(s.date) + '</span>' : '') +
           '</div>' +
