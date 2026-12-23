@@ -254,7 +254,27 @@ CONSULT_ACCESS_KEY: '',
    - `chapters` 는 영상 아래 “구간 버튼”이에요. `t` 는 그 구간이 시작되는 초(second). 필요 없으면 빼도 됩니다.
    - MP4는 용량이 커서 오프라인 캐시에서 빠져 있어요. (그래서 앱 열기는 빠르고, 영상은 볼 때만 내려받습니다)
 
-### 4-3. 수정한 내용이 고객에게 바로 보이게 하려면
+### 4-3. 네이버 블로그 클립(쇼츠) 링크 카드 추가
+네이버 블로그 **클립** 탭에 올린 세로 영상은 MP4 원본 대신 "네이버 클립에서 보기" 링크 카드로 쇼츠 탭에 넣습니다.
+1. 클립 썸네일을 `assets/` 에 넣습니다. (예: `assets/clip_gwanak.jpg`, 네이버 클립 목록 이미지 420×630)
+2. `data.js` 의 `SHORTS: [ ... ]` 안에 `video` 대신 `clipUrl` 을 넣습니다.
+   ```js
+   {
+     id: 'clip-gwanak',
+     badge: '네이버 클립',
+     title: '클립 제목',
+     desc: '한 줄 설명',
+     poster: 'assets/clip_gwanak.jpg',
+     durationLabel: '0:40',
+     date: '2026.12.17',
+     clipUrl: 'https://m.blog.naver.com/homeshieldcarelab/clip/17274204'
+   },
+   ```
+   - `clipUrl` 이 있고 `video` 가 없으면 쇼츠 탭에서 **썸네일 + 제목 + 설명 + "네이버 클립에서 보기"** 링크 카드로 표시됩니다.
+   - 클립 페이지는 `https://m.blog.naver.com/homeshieldcarelab/clip/<클립번호>` 형식이고, 클립번호는 블로그 클립 탭에서 클립을 눌렀을 때 주소에서 확인합니다.
+   - 새 썸네일 파일도 `sw.js` 의 `SHELL_FILES` 에 추가하고 `CACHE_NAME` 숫자를 올려 주세요.
+
+### 4-4. 수정한 내용이 고객에게 바로 보이게 하려면
 1. 수정한 폴더를 다시 배포합니다. (Netlify Drop: Deploys에 다시 끌어다 놓기 / Cloudflare: Create deployment / GitHub: 파일 다시 올리기 or Commit)
 2. **`sw.js` 의 첫 줄 근처 `CACHE_NAME` 숫자를 올려 주세요.** 예) `'homeshield-webapp-shell-v1'` → `'homeshield-webapp-shell-v2'`
    - 사이트를 이미 방문했던 고객의 휴대폰에 예전 버전이 캐시로 남아 있을 수 있는데, 숫자를 올리면 다음 방문 때 새 버전으로 바뀝니다.

@@ -5,7 +5,7 @@
    - CONFIG.CONSULT_ENDPOINT : 비워 두면 '문자 앱으로 보내기 / 전화' 방식으로 동작합니다.
                                Formspree·Web3Forms·구글 시트(Apps Script) 주소를 넣으면 자동 서버 접수로 전환!
    - CASES  : 시공사례 (사진 공정별 목록)
-   - SHORTS : 쇼츠 영상 (MP4 경로 + 포스터 이미지)
+   - SHORTS : 쇼츠 영상 (MP4 경로 + 포스터 이미지) · 네이버 블로그 클립 링크 카드 (poster + clipUrl)
    - MATERIALS : 내단열재 3종 비교
    자세한 추가 방법은 DEPLOY_GUIDE.md 를 보세요.
    ========================================================================= */
@@ -111,7 +111,7 @@ window.HS_DATA = {
     */
   ],
 
-  /* ───────────────────────── 쇼츠 영상 ───────────────────────── */
+  /* ───────────────────────── 쇼츠 영상 · 네이버 클립 ───────────────────────── */
   SHORTS: [
     {
       id: 'short-wangsimni',
@@ -149,8 +149,49 @@ window.HS_DATA = {
         { t: 37.5, label: '기밀 시공 핵심' },
         { t: 47.0, label: '무료 상담' }
       ]
+    },
+    /* ── 네이버 블로그 클립 (MP4 원본 대신 썸네일 + '네이버 클립에서 보기' 링크 카드) ── */
+    {
+      id: 'clip-gwanak',
+      badge: '네이버 클립',
+      title: '벽지 뒤에 이런 곰팡이가?! 아파트 베란다 확장방 단열공사 2일간의 변화!',
+      desc: '관악구 아파트 베란다 확장방의 2일간 단열공사 기록. 철거와 곰팡이 제거부터 아이소핑크 50T·이보드·목틀·석고보드 마감까지 담았습니다.',
+      poster: 'assets/clip_gwanak.jpg',
+      durationLabel: '0:40',
+      date: '2026.12.17',
+      clipUrl: 'https://m.blog.naver.com/homeshieldcarelab/clip/17274204'
+    },
+    {
+      id: 'clip-guri',
+      badge: '네이버 클립',
+      title: '곰팡이가 없어도 방이 춥다면? 구리시 아파트 133mm 이중 단열 시공!',
+      desc: '곰팡이 흔적은 없지만 냉기가 스몄던 구리시 아파트. 아이소핑크 100T와 OCC PP보드 33T, 133mm 이중 단열 시공 현장입니다.',
+      poster: 'assets/clip_guri.jpg',
+      durationLabel: '0:40',
+      date: '2026.12.11',
+      clipUrl: 'https://m.blog.naver.com/homeshieldcarelab/clip/17173545'
+    },
+    {
+      id: 'clip-suwon',
+      badge: '네이버 클립',
+      title: '수원 아파트 단열시공 — 매년 반복되는 작은방 결로·곰팡이, 아이소핑크 100T와 OCC PP보드로 해결',
+      desc: '매년 겨울 반복되는 작은방 결로와 곰팡이를 아이소핑크 100T, OCC PP보드로 해결한 수원 아파트 단열시공 현장입니다.',
+      poster: 'assets/clip_suwon.jpg',
+      durationLabel: '0:32',
+      date: '2026.12.07',
+      clipUrl: 'https://m.blog.naver.com/homeshieldcarelab/clip/17107674'
+    },
+    {
+      id: 'clip-bucheon',
+      badge: '네이버 클립',
+      title: '부천시 빌라 벽체 곰팡이 제거 및 OCC PP보드 33T 단열시공 현장',
+      desc: '부천시 빌라의 벽체 곰팡이 제거와 OCC PP보드 33T 단열시공 과정을 담은 현장 영상입니다.',
+      poster: 'assets/clip_bucheon.jpg',
+      durationLabel: '0:23',
+      date: '2026.12.05',
+      clipUrl: 'https://m.blog.naver.com/homeshieldcarelab/clip/17083999'
     }
-    /* ▼ 새 쇼츠는 아래 형식으로 복사해서 추가하세요 ▼
+    /* ▼ 새 쇼츠(MP4)는 아래 형식으로 복사해서 추가하세요 ▼
     {
       id: 'short-gangnam-01',
       badge: '시공 현장',
@@ -160,6 +201,17 @@ window.HS_DATA = {
       poster: 'assets/gangnam-01-poster.jpg',
       durationLabel: '0:40',
       chapters: [{ t: 0, label: '시공 전' }, { t: 12.5, label: '시공 후' }]
+    }
+    ▼ 네이버 클립 링크 카드 (MP4 없이 클립 페이지로 연결) ▼
+    {
+      id: 'clip-gangnam',
+      badge: '네이버 클립',
+      title: '클립 제목',
+      desc: '한 줄 설명',
+      poster: 'assets/clip_gangnam.jpg',
+      durationLabel: '0:40',
+      date: '2026.12.17',
+      clipUrl: 'https://m.blog.naver.com/homeshieldcarelab/clip/클립번호'
     }
     */
   ]

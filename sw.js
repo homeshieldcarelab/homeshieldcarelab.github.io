@@ -9,7 +9,7 @@
      방문자 브라우저의 옛 캐시가 자동으로 정리됩니다.
    ========================================================================= */
 
-const CACHE_NAME = 'homeshield-webapp-shell-v1';
+const CACHE_NAME = 'homeshield-webapp-shell-v2';
 
 const SHELL_FILES = [
   './',
@@ -36,7 +36,11 @@ const SHELL_FILES = [
   './assets/photo_09.jpg',
   './assets/ref-isopink.jpg',
   './assets/ref-eboard.jpg',
-  './assets/ref-occppboard.jpg'
+  './assets/ref-occppboard.jpg',
+  './assets/clip_gwanak.jpg',
+  './assets/clip_guri.jpg',
+  './assets/clip_suwon.jpg',
+  './assets/clip_bucheon.jpg'
 ];
 
 self.addEventListener('install', function (event) {
