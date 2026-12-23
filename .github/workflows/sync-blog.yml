@@ -1,0 +1,54 @@
+# 홈쉴드케어랩 — 네이버 블로그 RSS 하루 1회 자동 동기화
+# ---------------------------------------------------------------------------
+# · 매일 00:00 UTC = 한국시간 오전 9시에 자동 실행됩니다.
+# · Actions 탭에서 수동 실행(Run workflow)도 가능합니다.
+# · scripts/sync_blog_rss.py 가 blog-posts.js 를 새로 만들고, 내용이 바뀐 경우에만 커밋·푸시합니다.
+# · 이 워크플로가 동작하려면:
+#     1) 이 파일이 저장소 루트의 .github/workflows/sync-blog.yml 위치에 있어야 합니다.
+#     2) 저장소 Settings → Actions → General → Workflow permissions 가
+#        "Read and write permissions" 로 되어 있어야 합니다. (DEPLOY_GUIDE.md 5-1 참고)
+# ---------------------------------------------------------------------------
+name: 블로그 RSS 자동 동기화
+
+on:
+  schedule:
+    - cron: '0 0 * * *'   # UTC 00:00 = KST 09:00 (매일 오전 9시)
+  workflow_dispatch: {}    # 수동 실행 버튼 허용
+
+permissions:
+  contents: write         # blog-posts.js 커밋·푸시에 필요
+
+concurrency:
+  group: sync-blog-rss
+  cancel-in-progress: false
+
+jobs:
+  sync-blog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 저장소 내려받기
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 설치
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 네이버 블로그 RSS → blog-posts.js 동기화
+        run: python3 scripts/sync_blog_rss.py
+
+      - name: 글이 바뀐 경우에만 커밋·푸시
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain -- blog-posts.js)" ]; then
+            echo "blog-posts.js 변경 없음 — 커밋을 건너뜁니다."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add blog-posts.js
+          git commit -m "chore(blog): 네이버 블로그 최신 글 자동 동기화"
+          # 그사이 다른 커밋이 올라갔을 수 있으니 rebase 후 푸시
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

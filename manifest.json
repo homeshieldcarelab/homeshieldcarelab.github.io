@@ -1,0 +1,51 @@
+{
+  "name": "홈쉴드케어랩 – 결로·곰팡이·단열시공",
+  "short_name": "홈쉴드케어랩",
+  "description": "서울·경기 단열시공 전문 홈쉴드케어랩. 아이소핑크 100T·이보드·OCC PP보드 정밀 내단열 시공. 시공사례·쇼츠 영상 확인 후 무료 상담 신청.",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "id": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#122238",
+  "theme_color": "#122238",
+  "categories": ["business", "lifestyle"],
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "시공 상담 신청",
+      "short_name": "상담신청",
+      "description": "결로·곰팡이·단열시공 상담 신청서 작성",
+      "url": "./index.html#consult",
+      "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "쇼츠 영상 보기",
+      "short_name": "쇼츠",
+      "description": "시공 현장·자재 비교 쇼츠 영상",
+      "url": "./index.html#shorts",
+      "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
