@@ -9,12 +9,12 @@
      방문자 브라우저의 옛 캐시가 자동으로 정리됩니다.
    ========================================================================= */
 
-const CACHE_NAME = 'homeshield-webapp-shell-v2';
+const CACHE_NAME = 'homeshield-webapp-shell-v3';
 
 const SHELL_FILES = [
   './',
   './index.html',
-  './data.js',
+  './data.js?v=3',
   './blog-posts.js',
   './manifest.json',
   './assets/icon-192.png?v=2',
