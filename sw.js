@@ -9,12 +9,12 @@
      방문자 브라우저의 옛 캐시가 자동으로 정리됩니다.
    ========================================================================= */
 
-const CACHE_NAME = 'homeshield-webapp-shell-v3';
+const CACHE_NAME = 'homeshield-webapp-shell-v4';
 
 const SHELL_FILES = [
   './',
   './index.html',
-  './data.js?v=3',
+  './data.js?v=4',
   './blog-posts.js',
   './manifest.json',
   './assets/icon-192.png?v=2',
@@ -43,7 +43,20 @@ const SHELL_FILES = [
   './assets/clip_gwanak.jpg',
   './assets/clip_guri.jpg',
   './assets/clip_suwon.jpg',
-  './assets/clip_bucheon.jpg'
+  './assets/clip_bucheon.jpg',
+  './assets/icheon-thumbnail.jpg',
+  './assets/shorts-icheon-poster.jpg',
+  './assets/icheon-01.jpg',
+  './assets/icheon-02.jpg',
+  './assets/icheon-03.jpg',
+  './assets/icheon-04.jpg',
+  './assets/icheon-05.jpg',
+  './assets/icheon-06.jpg',
+  './assets/icheon-07.jpg',
+  './assets/icheon-08.jpg',
+  './assets/icheon-09.jpg',
+  './assets/icheon-10.jpg',
+  './assets/icheon-11.jpg'
 ];
 
 self.addEventListener('install', function (event) {

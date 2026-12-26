@@ -74,6 +74,29 @@ window.HS_DATA = {
   /* ───────────────────────── 시공사례 ───────────────────────── */
   CASES: [
     {
+      id: 'icheon-2026',
+      blogPostId: '224531471697', // 네이버 블로그 글 번호 — 블로그 목록에서 이 글은 앱 상세로 안내합니다
+      title: '[이천시 빌라] 안방·작은방 외벽 결로·곰팡이, OCC PP보드 33T 단열시공',
+      region: '경기도 이천시 빌라',
+      material: 'OCC PP보드 33T + 우레탄폼 충진',
+      date: '2026.12.26',
+      cover: 'assets/icheon-thumbnail.jpg',
+      summary: '안방 외벽 2면과 작은방 외벽 1면의 곰팡이·결로를 해결하기 위해 오염된 벽지를 완전히 철거하고, OCC PP보드 33T 밀착 시공과 우레탄폼 틈새 충진으로 깔끔하게 마무리했습니다.',
+      steps: [
+        { img: 'assets/icheon-01.jpg', label: '안방 외벽 시공 전', text: '안방 외벽 벽지가 들뜨고 모서리에는 검은 곰팡이가 올라와 있었습니다.' },
+        { img: 'assets/icheon-02.jpg', label: '오염된 벽지 상태', text: '벽지를 걷어내자 곰팡이 핀 벽면이 그대로 드러났습니다.' },
+        { img: 'assets/icheon-03.jpg', label: '안방 벽지·마감재 철거', text: '오염된 기존 벽지와 주변 마감재를 꼼꼼히 걷어냈습니다.' },
+        { img: 'assets/icheon-04.jpg', label: '안방 외벽 2면 면 정리', text: '바탕면을 깨끗하게 정리해 단열 보드가 밀착될 면을 만들었습니다.' },
+        { img: 'assets/icheon-05.jpg', label: 'OCC PP보드 33T 밀착 시공', text: '안방 외벽 2면 치수에 맞춰 재단한 OCC PP보드 33T를 빈틈없이 시공했습니다.' },
+        { img: 'assets/icheon-06.jpg', label: '이음매·모서리 우레탄폼 충진', text: '보드 세로 이음매와 모서리 틈새에 우레탄폼을 충진해 열교를 차단했습니다.' },
+        { img: 'assets/icheon-07.jpg', label: '안방 외벽 완료', text: '틈새 없이 깔끔하게 마감된 안방 외벽입니다.' },
+        { img: 'assets/icheon-08.jpg', label: '작은방 외벽 시공 전', text: '작은방 외벽도 벽지가 찢기고 오염된 상태였습니다.' },
+        { img: 'assets/icheon-09.jpg', label: '작은방 외벽 단열시공', text: '작은방 외벽 1면에도 OCC PP보드 33T를 밀착 시공하고 우레탄폼으로 틈새를 막았습니다.' },
+        { img: 'assets/icheon-10.jpg', label: '작은방 외벽 완료', text: '이음매 없이 반듯하고 균일한 단열 면이 완성됐습니다.' },
+        { img: 'assets/icheon-11.jpg', label: '전체 시공 완료', text: '안방과 작은방 외벽 단열 시공을 깔끔하게 마무리했습니다.' }
+      ]
+    },
+    {
       id: 'wangsimni-2026',
       blogPostId: '224525920349', // 네이버 블로그 글 번호 — 블로그 목록에서 이 글은 앱 상세로 안내합니다
       title: '[왕십리] 아파트 결로·곰팡이·단열시공 현장',
@@ -113,6 +136,26 @@ window.HS_DATA = {
 
   /* ───────────────────────── 쇼츠 영상 · 네이버 클립 ───────────────────────── */
   SHORTS: [
+    {
+      id: 'short-icheon',
+      badge: '시공 현장',
+      title: '[이천시 빌라] 안방·작은방 곰팡이 결로, OCC PP보드 33T 단열시공 35초',
+      desc: '벽지 뜯자마자 드러난 곰팡이부터 완전 철거, OCC PP보드 33T 밀착 시공, 우레탄폼 충진까지 35초로 정리했습니다. 댓글에 "외벽" 남기고 저장해 두세요.',
+      video: 'assets/icheon-shorts.mp4',
+      poster: 'assets/shorts-icheon-poster.jpg',
+      durationLabel: '0:35',
+      chapters: [
+        { t: 0,     label: '곰팡이 벽지' },
+        { t: 4.1,   label: '이천시 빌라 현장' },
+        { t: 7.77,  label: '벽지 철거' },
+        { t: 10.13, label: '바탕면 정리' },
+        { t: 13.3,  label: 'OCC PP보드 33T' },
+        { t: 16.94, label: '우레탄폼 충진' },
+        { t: 21.2,  label: '안방 완성' },
+        { t: 24.03, label: '작은방 시공' },
+        { t: 27.59, label: '댓글·저장·문의' }
+      ]
+    },
     {
       id: 'short-wangsimni',
       badge: '시공 현장',
