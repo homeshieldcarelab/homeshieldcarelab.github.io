@@ -80,7 +80,7 @@ window.HS_DATA = {
       region: '경기도 이천시 빌라',
       material: 'OCC PP보드 33T + 우레탄폼 충진',
       date: '2026.12.26',
-      cover: 'assets/icheon-thumbnail.jpg',
+      cover: 'assets/icheon-cover.jpg',
       summary: '안방 외벽 2면과 작은방 외벽 1면의 곰팡이·결로를 해결하기 위해 오염된 벽지를 완전히 철거하고, OCC PP보드 33T 밀착 시공과 우레탄폼 틈새 충진으로 깔끔하게 마무리했습니다.',
       steps: [
         { img: 'assets/icheon-01.jpg', label: '안방 외벽 시공 전', text: '안방 외벽 벽지가 들뜨고 모서리에는 검은 곰팡이가 올라와 있었습니다.' },

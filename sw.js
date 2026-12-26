@@ -45,6 +45,7 @@ const SHELL_FILES = [
   './assets/clip_suwon.jpg',
   './assets/clip_bucheon.jpg',
   './assets/icheon-thumbnail.jpg',
+  './assets/icheon-cover.jpg',
   './assets/shorts-icheon-poster.jpg',
   './assets/icheon-01.jpg',
   './assets/icheon-02.jpg',
